@@ -37,3 +37,16 @@ Goals
 - Improve my programming skills.
 - Participate in academic competitions.
 - Develop my personal portfolio website.
+
+## Development Journey
+
+My journey in computer science begins here.
+
+### Learning Roadmap
+
+- Git and GitHub
+- HTML and CSS
+- JavaScript
+- Python
+- C++
+- Algorithms and Data Structures
