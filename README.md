@@ -19,16 +19,19 @@ Currently Learning
 - Algorithms and Data Structures
 - Artificial Intelligence
 - Internet of Things
+  
 Projects
 - Forest Guardian
 - AIoT Waste Sorting Machine
 - Raise Hand Counter
+  
 Interests
 - Computer Science
 - Competitive Programming
 - Robotics and Engineering
 - Mathematics
 - Scientific Research
+  
 Goals
 - Build meaningful technology projects.
 - Improve my programming skills.
